@@ -1,0 +1,8 @@
+<map id="Circuito.hh" name="Circuito.hh">
+<area shape="rect" id="node1" title="Especificación de la clase Circuito." alt="" coords="121,5,203,32"/>
+<area shape="rect" id="node2" href="$_torneo_8hh.html" title="Especificación de la clase Torneo." alt="" coords="123,80,201,107"/>
+<area shape="rect" id="node4" href="$_cjt__jugadores_8hh.html" title="Especificación de la clase Cjt_jugadores." alt="" coords="5,155,124,181"/>
+<area shape="rect" id="node5" href="$_cjt__categorias_8hh.html" title="Especificación de la clase Cjt_categorias." alt="" coords="199,155,322,181"/>
+<area shape="rect" id="node3" href="$_jugador_8hh.html" title="Especificación de la clase Jugador." alt="" coords="63,229,149,256"/>
+<area shape="rect" id="node6" href="$_categoria_8hh.html" title="Especificación de la clase Categoria." alt="" coords="213,229,308,256"/>
+</map>

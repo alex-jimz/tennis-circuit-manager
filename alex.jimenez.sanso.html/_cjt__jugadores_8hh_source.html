@@ -1,0 +1,144 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=9"/>
+<meta name="generator" content="Doxygen 1.8.17"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>PRO2 - Práctica 2022: Circuito de torneos de tenis.: Fichero Fuente Cjt_jugadores.hh</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr style="height: 56px;">
+  <td id="projectalign" style="padding-left: 0.5em;">
+   <div id="projectname">PRO2 - Práctica 2022: Circuito de torneos de tenis.
+   &#160;<span id="projectnumber">version 06-abr-2022</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Generado por Doxygen 1.8.17 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+var searchBox = new SearchBox("searchBox", "search",false,'Buscar');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:cf05388f2679ee054f2beb29a391d25f4e673ac3&amp;dn=gpl-2.0.txt GPL-v2 */
+$(function() {
+  initMenu('',true,false,'search.php','Buscar');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<iframe src="javascript:void(0)" frameborder="0" 
+        name="MSearchResults" id="MSearchResults">
+</iframe>
+</div>
+
+<div class="header">
+  <div class="headertitle">
+<div class="title">Cjt_jugadores.hh</div>  </div>
+</div><!--header-->
+<div class="contents">
+<a href="_cjt__jugadores_8hh.html">Ir a la documentación de este archivo.</a><div class="fragment"><div class="line"><a name="l00001"></a><span class="lineno">    1</span>&#160; </div>
+<div class="line"><a name="l00005"></a><span class="lineno">    5</span>&#160;<span class="preprocessor">#ifndef _CJT_JUGADORES_HH_</span></div>
+<div class="line"><a name="l00006"></a><span class="lineno">    6</span>&#160;<span class="preprocessor">#define _CJT_JUGADORES_HH_</span></div>
+<div class="line"><a name="l00007"></a><span class="lineno">    7</span>&#160; </div>
+<div class="line"><a name="l00008"></a><span class="lineno">    8</span>&#160;<span class="preprocessor">#include &quot;<a class="code" href="_jugador_8hh.html">Jugador.hh</a>&quot;</span></div>
+<div class="line"><a name="l00009"></a><span class="lineno">    9</span>&#160; </div>
+<div class="line"><a name="l00010"></a><span class="lineno">   10</span>&#160;<span class="preprocessor">#ifndef NO_DIAGRAM</span></div>
+<div class="line"><a name="l00011"></a><span class="lineno">   11</span>&#160;<span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a name="l00012"></a><span class="lineno">   12</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00013"></a><span class="lineno">   13</span>&#160; </div>
+<div class="line"><a name="l00020"></a><span class="lineno"><a class="line" href="class_cjt__jugadores.html">   20</a></span>&#160;<span class="keyword">class </span><a class="code" href="class_cjt__jugadores.html">Cjt_jugadores</a></div>
+<div class="line"><a name="l00021"></a><span class="lineno">   21</span>&#160;  {</div>
+<div class="line"><a name="l00022"></a><span class="lineno">   22</span>&#160; </div>
+<div class="line"><a name="l00023"></a><span class="lineno">   23</span>&#160;<span class="keyword">public</span>:</div>
+<div class="line"><a name="l00024"></a><span class="lineno">   24</span>&#160;  <span class="comment">//Constructoras</span></div>
+<div class="line"><a name="l00025"></a><span class="lineno">   25</span>&#160; </div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;  <a class="code" href="class_cjt__jugadores.html#af40661f610000ab6febf3ea0de7a451b">Cjt_jugadores</a>();</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160; </div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;  <span class="comment">//Modificadoras</span></div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160; </div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;  <span class="keywordtype">bool</span> <a class="code" href="class_cjt__jugadores.html#ab927ddc90b51422cf75fb57dcee40ea3">anadir_jugador</a>(<span class="keywordtype">string</span> <span class="keywordtype">id</span>);</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160; </div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;  <span class="keywordtype">bool</span> <a class="code" href="class_cjt__jugadores.html#af2d7a1f32b2f5523d9002ba28b0b3d5f">eliminar_jugador</a>(<span class="keywordtype">string</span> <span class="keywordtype">id</span>);</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160; </div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="class_cjt__jugadores.html#ab740c812394882952a0bb9008d921123">mod_jugador</a>(<span class="keyword">const</span> <a class="code" href="class_jugador.html">Jugador</a>&amp; player);</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160; </div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="class_cjt__jugadores.html#a5fef5f95262ae824b81dc7fbfc1874d1">sum_jugador</a>(<span class="keyword">const</span> <a class="code" href="class_jugador.html">Jugador</a>&amp; player);</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160; </div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160; </div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;  <span class="comment">// Consultoras</span></div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160; </div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;  <a class="code" href="class_jugador.html">Jugador</a> <a class="code" href="class_cjt__jugadores.html#ac7179f3892dbed54b1660cf7b874f64b">consultar_jugador</a>(<span class="keywordtype">string</span> <span class="keywordtype">id</span>, <span class="keywordtype">bool</span>&amp; b, <span class="keywordtype">int</span>&amp; pos) <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160; </div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;  <span class="keywordtype">string</span> <a class="code" href="class_cjt__jugadores.html#a53c65d47592ff5ef952ec721c98fedb4">consultar_jugador_pos</a>(<span class="keywordtype">int</span> pos) <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160; </div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;  <span class="keywordtype">int</span> <a class="code" href="class_cjt__jugadores.html#a7bbf6a8cecb8c20729a29f09976f45de">consultar_size</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160; </div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160; </div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;  <span class="comment">// Lectura del conjunto de jugadores</span></div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160; </div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="class_cjt__jugadores.html#a625e1ba48fc2f9b7c868820e1dc417f1">leer</a>();</div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160; </div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;  <span class="comment">// Escritura del conjunto de jugadores</span></div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160; </div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="class_cjt__jugadores.html#ac3f2f31326ac75c7b610dcef87d86370">escribir_conjunto</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160; </div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;  <span class="keywordtype">void</span> <a class="code" href="class_cjt__jugadores.html#a26d1501417894f4d718ce12a182968d6">escribir_ranking</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160; </div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;<span class="keyword">private</span>:</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;    vector&lt;Jugador&gt; conjunto;</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;    vector&lt;Jugador&gt; ranking;</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;};</div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;<span class="preprocessor">#endif</span></div>
+</div><!-- fragment --></div><!-- contents -->
+<div class="ttc" id="aclass_cjt__jugadores_html"><div class="ttname"><a href="class_cjt__jugadores.html">Cjt_jugadores</a></div><div class="ttdoc">Representa un conjunto de jugadores.</div><div class="ttdef"><b>Definition:</b> <a href="_cjt__jugadores_8hh_source.html#l00020">Cjt_jugadores.hh:20</a></div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_a5fef5f95262ae824b81dc7fbfc1874d1"><div class="ttname"><a href="class_cjt__jugadores.html#a5fef5f95262ae824b81dc7fbfc1874d1">Cjt_jugadores::sum_jugador</a></div><div class="ttdeci">void sum_jugador(const Jugador &amp;player)</div><div class="ttdoc">Suma de puntos y estadísticas a un jugador.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_ab927ddc90b51422cf75fb57dcee40ea3"><div class="ttname"><a href="class_cjt__jugadores.html#ab927ddc90b51422cf75fb57dcee40ea3">Cjt_jugadores::anadir_jugador</a></div><div class="ttdeci">bool anadir_jugador(string id)</div><div class="ttdoc">Añade un jugador al conjunto de jugadores.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_af40661f610000ab6febf3ea0de7a451b"><div class="ttname"><a href="class_cjt__jugadores.html#af40661f610000ab6febf3ea0de7a451b">Cjt_jugadores::Cjt_jugadores</a></div><div class="ttdeci">Cjt_jugadores()</div><div class="ttdoc">Creadora por defecto.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_a53c65d47592ff5ef952ec721c98fedb4"><div class="ttname"><a href="class_cjt__jugadores.html#a53c65d47592ff5ef952ec721c98fedb4">Cjt_jugadores::consultar_jugador_pos</a></div><div class="ttdeci">string consultar_jugador_pos(int pos) const</div><div class="ttdoc">Consultora de jugador segun la posición.</div></div>
+<div class="ttc" id="a_jugador_8hh_html"><div class="ttname"><a href="_jugador_8hh.html">Jugador.hh</a></div><div class="ttdoc">Especificación de la clase Jugador.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_af2d7a1f32b2f5523d9002ba28b0b3d5f"><div class="ttname"><a href="class_cjt__jugadores.html#af2d7a1f32b2f5523d9002ba28b0b3d5f">Cjt_jugadores::eliminar_jugador</a></div><div class="ttdeci">bool eliminar_jugador(string id)</div><div class="ttdoc">Elimina el jugador con nombre id del conjunto de jugadores.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_a7bbf6a8cecb8c20729a29f09976f45de"><div class="ttname"><a href="class_cjt__jugadores.html#a7bbf6a8cecb8c20729a29f09976f45de">Cjt_jugadores::consultar_size</a></div><div class="ttdeci">int consultar_size() const</div><div class="ttdoc">Consultora del número de jugadores.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_ac3f2f31326ac75c7b610dcef87d86370"><div class="ttname"><a href="class_cjt__jugadores.html#ac3f2f31326ac75c7b610dcef87d86370">Cjt_jugadores::escribir_conjunto</a></div><div class="ttdeci">void escribir_conjunto() const</div><div class="ttdoc">Operación de escritura del conjunto.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_ab740c812394882952a0bb9008d921123"><div class="ttname"><a href="class_cjt__jugadores.html#ab740c812394882952a0bb9008d921123">Cjt_jugadores::mod_jugador</a></div><div class="ttdeci">void mod_jugador(const Jugador &amp;player)</div><div class="ttdoc">Sobreescribe el jugador con puntos y estadísticas diferentes.</div></div>
+<div class="ttc" id="aclass_jugador_html"><div class="ttname"><a href="class_jugador.html">Jugador</a></div><div class="ttdoc">Representa un jugador o jugadora de tenis, junto con sus estadísticas.</div><div class="ttdef"><b>Definition:</b> <a href="_jugador_8hh_source.html#l00019">Jugador.hh:19</a></div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_a625e1ba48fc2f9b7c868820e1dc417f1"><div class="ttname"><a href="class_cjt__jugadores.html#a625e1ba48fc2f9b7c868820e1dc417f1">Cjt_jugadores::leer</a></div><div class="ttdeci">void leer()</div><div class="ttdoc">Operación de lectura.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_ac7179f3892dbed54b1660cf7b874f64b"><div class="ttname"><a href="class_cjt__jugadores.html#ac7179f3892dbed54b1660cf7b874f64b">Cjt_jugadores::consultar_jugador</a></div><div class="ttdeci">Jugador consultar_jugador(string id, bool &amp;b, int &amp;pos) const</div><div class="ttdoc">Consultora de jugador.</div></div>
+<div class="ttc" id="aclass_cjt__jugadores_html_a26d1501417894f4d718ce12a182968d6"><div class="ttname"><a href="class_cjt__jugadores.html#a26d1501417894f4d718ce12a182968d6">Cjt_jugadores::escribir_ranking</a></div><div class="ttdeci">void escribir_ranking() const</div><div class="ttdoc">Operación de escritura del ranking.</div></div>
+<!-- start footer part -->
+<hr class="footer"/><address class="footer"><small>
+Generado por &#160;<a href="http://www.doxygen.org/index.html">
+<img class="footer" src="doxygen.png" alt="doxygen"/>
+</a> 1.8.17
+</small></address>
+</body>
+</html>
